@@ -158,11 +158,11 @@ hash = "a1bd95cfb6d2f1066a1b4460b9dcd4e91bcf1d1ee4c3090496d1a5bd42bc3ac6"
 
 [[files]]
 file = "mods/archers-fabric-2.6.8+1.21.1.jar"
-hash = "de8cca297fcee45a506a7eafec25efe833ca40ced458f2435262742cb57616ac"
+hash = "7dbbcc814373bda242adc23bf54f9dcc73741af5944b5c94438c733d947f6488"
 
 [[files]]
 file = "mods/archers_expansion-fabric-1.4.5+1.21.1.jar"
-hash = "f1b2a6c1328c8f86baa75064d93124c825e8cc240717f49ab7bb03f573fca3ac"
+hash = "7c0b26a25e820dd9211331fc6a9a2eb55a51096749d4f0a576f438a2c78ba5d3"
 
 [[files]]
 file = "mods/architectury-13.0.8-fabric.jar"
@@ -202,7 +202,7 @@ hash = "f34ddaeb29314832e16f1404f928a5a0a66c96e7ff11d5e2fa604657d2116d09"
 
 [[files]]
 file = "mods/berserker_rpg-fabric-2.5.3+1.21.1.jar"
-hash = "11731fcc472b5edd1b6493f9bb00ab54667a632921c960033a4f5fb05f343473"
+hash = "66f9bd912b16fa456852452acfa9cb5a138b4a29c752a5e0eb7524d4cd5b6897"
 
 [[files]]
 file = "mods/bettercombat-fabric-2.2.5+1.21.1.jar"
@@ -254,7 +254,7 @@ hash = "9c2f9fb2582275d15ba2d5eb9acf4da1b086679516f078ae5a2aa9e2fb49c69d"
 
 [[files]]
 file = "mods/elemental_wizards_rpg-fabric-2.5.3+1.21.1.jar"
-hash = "5a5df183b36e0e48c6da042d3f891082f9e5bca3127178f917f9938bb86f989c"
+hash = "6621cc927fc893dda1e2b520588fe767740a16c626190b1319d27a3f7784c8d0"
 
 [[files]]
 file = "mods/elytraslot-fabric-9.0.1+1.21.1.jar"
@@ -279,7 +279,7 @@ hash = "343ca6bdabd5b1b0784bd48afd2f02d87b25338dd51f32354ee72e2a2e7a8de4"
 
 [[files]]
 file = "mods/forcemaster_rpg-fabric-2.5.3+1.21.1.jar"
-hash = "2a28235063543c2b6acd33adf65a638448111a429f1fcedd061d17bf9e98a9cb"
+hash = "8dde633e1c86fb17bd608108a17b763d5bc8815f438051e3ee789219a9f91e78"
 
 [[files]]
 file = "mods/framework-fabric-1.21.1-0.13.1.jar"
@@ -387,7 +387,7 @@ hash = "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec"
 
 [[files]]
 file = "mods/paladins-fabric-2.6.4+1.21.1.jar"
-hash = "2137a8d212facddde09f780d28043cbc8e1fa68cc61488034a63bf50ccbea8a7"
+hash = "5fb12d8910e45de1fa45d9953d8da4f2dfea0ba0bbd92168997807b3729ae795"
 
 [[files]]
 file = "mods/player-animation-lib-fabric-2.0.1+1.21.1.jar"
@@ -432,7 +432,7 @@ hash = "8c2624ddeda09d00c42095a37281dc502c6dcaffae68a3e08c3ea57fef28425e"
 
 [[files]]
 file = "mods/rogues-fabric-2.6.4+1.21.1.jar"
-hash = "ff586d9b1cd3ae73b5326a68bd9ef86080faca544832663bd4fec046db5407e1"
+hash = "594b7646fd68acd9299a88e56ea9473649259dae179bb650636e89b00358ea57"
 
 [[files]]
 file = "mods/rpg-minibosses-1.10.3+1.21.1.jar"
@@ -528,7 +528,7 @@ hash = "2aaa5d14020e6f39759d371af56611f6b1e0ed5ce8fbd8e6bd228d8f29ed0c1e"
 
 [[files]]
 file = "mods/wizards-fabric-2.6.5+1.21.1.jar"
-hash = "9d75a5a65558d578aa26c2e2dd7573ceae606b812bc3f83f1981ca12774fbf21"
+hash = "e8531b612a287d5d6e566a6429aa3860693ea4a1608564808b868bd13f87d96f"
 
 [[files]]
 file = "mods/xaerominimap-fabric-1.21.1-25.3.5.jar"
