@@ -158,11 +158,11 @@ hash = "a1bd95cfb6d2f1066a1b4460b9dcd4e91bcf1d1ee4c3090496d1a5bd42bc3ac6"
 
 [[files]]
 file = "mods/archers-fabric-2.6.8+1.21.1.jar"
-hash = "7dbbcc814373bda242adc23bf54f9dcc73741af5944b5c94438c733d947f6488"
+hash = "eb18095bffdfa6ecdb87ef8585f7769adf37417eb0effabd7c81fec9ad5a021b"
 
 [[files]]
 file = "mods/archers_expansion-fabric-1.4.5+1.21.1.jar"
-hash = "7c0b26a25e820dd9211331fc6a9a2eb55a51096749d4f0a576f438a2c78ba5d3"
+hash = "d064ea3b823333654ec0ec3f3a47c3d58ae2d447856df7785a2d55c6398f8660"
 
 [[files]]
 file = "mods/architectury-13.0.8-fabric.jar"
@@ -202,7 +202,7 @@ hash = "f34ddaeb29314832e16f1404f928a5a0a66c96e7ff11d5e2fa604657d2116d09"
 
 [[files]]
 file = "mods/berserker_rpg-fabric-2.5.3+1.21.1.jar"
-hash = "66f9bd912b16fa456852452acfa9cb5a138b4a29c752a5e0eb7524d4cd5b6897"
+hash = "d44a77c843f861cb452c1821033039b505cbf810c257dfc45e73ae6354de3259"
 
 [[files]]
 file = "mods/bettercombat-fabric-2.2.5+1.21.1.jar"
