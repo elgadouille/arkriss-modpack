@@ -37,10 +37,6 @@ file = "config/rpgsystems/rpgsystems_misc_client.json"
 hash = "987f98bbce1b8617f610f7e0a9851244102e1569a8a9f33668f2b3840d50e9a0"
 
 [[files]]
-file = "config/rpgsystems/rpgsystems_partyhud_client.json"
-hash = "f02a0d1558a7798bff3a37fc6889dc465557b49d78a38c7b94a1afa52d443e18"
-
-[[files]]
 file = "config/rpgsystems/titles_client.json"
 hash = "8a4f08a480b660ff8c809a585d04dc4bc070cad71336d49e3a974307f1c389cb"
 
