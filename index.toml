@@ -511,6 +511,10 @@ file = "mods/trinkets-3.10.0.jar"
 hash = "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f"
 
 [[files]]
+file = "mods/universal_shops-1.7.1+1.21.jar"
+hash = "119a3d2a283bcfbd3e62ba955d231dc52cdc43da0ab2be44cd3dfa32e3e466da"
+
+[[files]]
 file = "mods/village_taverns-fabric-1.1.5+1.21.1.jar"
 hash = "c3c2223eb3e8e3559303653dc4928a9d52a75cf49a6bc38fb78d6204fcc9f58d"
 
